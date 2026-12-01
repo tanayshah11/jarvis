@@ -4,7 +4,7 @@ A privacy-first, on-device AI assistant. Your data never leaves your phone.
 
 Every consumer AI assistant in 2025 ships your data to a cloud, indefinitely. Jarvis is designed from the opposite default: assume the cloud is hostile, then see how much you can do with a backend that genuinely doesn't see your data.
 
-**Case study:** [tanayshah.dev/projects/jarvis](https://tanayshah.dev/projects/jarvis)
+**Case study:** [tanayshah.dev/projects/jarvis/](https://tanayshah.dev/projects/jarvis/)
 
 ## Architecture
 
@@ -72,7 +72,7 @@ docker compose up -d
 
 ## Status
 
-Prototype. Built in 2025 to test how much utility a fat-client / thin-backend assistant can deliver under the strict assumption that the backend never sees real user data. See the [case study](https://tanayshah.dev/projects/jarvis) for the design decisions and tradeoffs.
+Prototype. Built in 2025 to test how much utility a fat-client / thin-backend assistant can deliver under the strict assumption that the backend never sees real user data. See the [case study](https://tanayshah.dev/projects/jarvis/) for the design decisions and tradeoffs.
 
 ## License
 
